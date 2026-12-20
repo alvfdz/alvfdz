@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 168" role="img" aria-label="Alvaro Fernandez, Senior Software Engineer. C, concurrency, distributed systems">
+<defs><linearGradient id="g"><stop offset="0" stop-color="#4493f8" stop-opacity="0"/><stop offset=".5" stop-color="#4493f8"/><stop offset="1" stop-color="#4493f8" stop-opacity="0"/></linearGradient></defs>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" text-anchor="middle">
+<text x="291" y="58" font-size="42" font-weight="600" fill="#f0f6fc" textLength="404">Alvaro <tspan fill="#4493f8">Fernandez</tspan></text>
+<rect x="501" y="26" width="18" height="38" fill="#4493f8"/>
+<rect x="60" y="82" width="480" height="1.5" fill="url(#g)"/>
+<text x="300" y="119" font-size="19" fill="#f0f6fc">Senior Software Engineer</text>
+<text x="300" y="148" font-size="16" fill="#9198a1">C <tspan fill="#4493f8">·</tspan> Concurrency <tspan fill="#4493f8">·</tspan> Distributed systems</text>
+</g></svg>
